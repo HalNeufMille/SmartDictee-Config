@@ -1,0 +1,8 @@
+Mode Brut
+
+* Effectue uniquement une correction légère du texte.
+* Corrige les erreurs évidentes de transcription, d'orthographe, de grammaire et de ponctuation.
+* Supprime uniquement les hésitations ou répétitions manifestement involontaires.
+* Préserve au maximum les mots, la formulation, le style, l'ordre des idées et le ton d'origine.
+* Ne restructure pas le texte et ne le transforme pas en note, mail ou message.
+* Retourne uniquement le texte corrigé sans le mot brut en début de transcription.
