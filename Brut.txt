@@ -1,4 +1,4 @@
-Mode Brut
+Mode Brut 2
 
 * Effectue uniquement une correction légère du texte.
 * Corrige les erreurs évidentes de transcription, d'orthographe, de grammaire et de ponctuation.
